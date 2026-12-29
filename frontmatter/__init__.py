@@ -27,7 +27,7 @@ class Frontmatter:
         frontmatter -- string representation of YAML
         """
         fmatter = ""
-        body = ""
+        body = string
         result = cls._regex.search(string)
 
         if result:

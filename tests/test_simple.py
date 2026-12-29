@@ -1,5 +1,13 @@
 from frontmatter import Frontmatter
 
+plain = "\n  A post without a header.\n\nSecond paragraph.\n"
+assert Frontmatter.read(plain) == {
+    "attributes": None,
+    "body": plain,
+    "frontmatter": "",
+}
+assert Frontmatter.read("")["body"] == ""
+
 post = Frontmatter.read_file('./tests/testfile.md')
 
 print("\n[attributes]")
